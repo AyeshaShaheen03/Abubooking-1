@@ -21,9 +21,9 @@ const features = [
     icon: DeviceCardsIcon,
   },
   {
-    name: 'Local Expertise',
+    name: 'Specialized AI Assistants Marketplace',
     description:
-      'AbuBooking understands your local culture and provides personalized, relevant suggestions for the Middle East.',
+      'Choose the best assistant for your needs, from scheduling to travel booking, all in one platform.',
     icon: DeviceClockIcon,
   },
   // {
@@ -33,21 +33,21 @@ const features = [
   //   icon: DeviceListIcon,
   // },
   {
-    name: 'All-in-One Booking',
+    name: 'Seamless Scheduling and Reminders',
     description:
-      'From property maintenance and transportation to flights and hotels, manage all your bookings in one app.',
+      'Easily manage your day with intuitive task scheduling and timely reminders to keep you on track.',
     icon: DeviceLockIcon,
   },
   {
-    name: 'Seamless Integration',
+    name: 'Cultural and Contextual Understanding',
     description:
-      'With an integrated calendar, receive reminders and manage tasks without leaving the app.',
+      'Designed to understand your personality, goals, and cultural nuances for a truly personalized experience.',
     icon: DeviceChartIcon,
   },
   {
-    name: 'Profit from your network',
+    name: 'End-of-Day Summaries',
     description:
-      'Invite new insiders to get tips faster and beat even other Pocket users.',
+      'Get a quick overview of completed and pending tasks to reflect and plan better for tomorrow.',
     icon: DeviceListIcon,
   },
 ]
