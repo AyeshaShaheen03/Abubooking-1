@@ -54,8 +54,8 @@ const Header = ({ locale }) => {
         } ${locale === "ar" ? "rtl" : ""}`}
       >
         <div className="p-0 container w-full">
-          <div className="flex justify-end mb-1">
-            <LocaleSelection />
+          <div className="flex justify-end mb-1 mt-5">
+            {/* <LocaleSelection /> */}
           </div>
           <div className="relative -mx-4 flex items-start">
             <div className="flex items-center w-100 h-100 header-logo max-w-full xl:mr-12" >
@@ -65,7 +65,7 @@ const Header = ({ locale }) => {
               >
                 {/* Light mode */}
                 <Image
-    style={{ maxWidth: "200px", height: "auto" }}
+    style={{ maxWidth: "800px", height: "auto" }}
     src="/images/favicon.png"
     alt="logo"
     width={250}

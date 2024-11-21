@@ -7,30 +7,30 @@ const menuData = (): Menu[] => {
   const t = useTranslations("navbar");
 
   return [
-    {
-      id: 1,
-      title: t("features"),
-      path: "#secondary-features",
-      newTab: false,
-    },
-    {
-      id: 2,
-      title: t("reviews"),
-      path: "#reviews",
-      newTab: false,
-    },
-    {
-      id: 3,
-      title: t("pricing"),
-      path: "#pricing",
-      newTab: false,
-    },
-    {
-      id: 4,
-      title: t("faqs"),
-      path: "#faqs",
-      newTab: false,
-    },
+    // {
+    //   id: 1,
+    //   title: t("features"),
+    //   path: "#secondary-features",
+    //   newTab: false,
+    // },
+    // {
+    //   id: 2,
+    //   title: t("reviews"),
+    //   path: "#reviews",
+    //   newTab: false,
+    // },
+    // {
+    //   id: 3,
+    //   title: t("pricing"),
+    //   path: "#pricing",
+    //   newTab: false,
+    // },
+    // {
+    //   id: 4,
+    //   title: t("faqs"),
+    //   path: "#faqs",
+    //   newTab: false,
+    // },
     // {
     //   id: 5,
     //   title: t("contactUs"),

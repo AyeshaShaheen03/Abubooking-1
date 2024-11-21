@@ -36,7 +36,7 @@ export function Footer() {
     height={75}
     className=""
   />
-  <p className="mt-2 text-sm text-gray-500 text-center">invert at perfect time</p>
+  {/* <p className="mt-2 text-sm text-gray-500 text-center">invert at perfect time</p> */}
 </div>
 
             {/* <nav className="mt-11 flex gap-8">
