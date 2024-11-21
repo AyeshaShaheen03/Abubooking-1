@@ -52,8 +52,14 @@ export function Button({ className, ...props }: ButtonProps) {
   )
 
   return typeof props.href === 'undefined' ? (
-    <button className={className} {...props} />
+    <>
+    {/* @ts-ignore */}
+    <button type="submit" className={className} {...props} />
+  </>
   ) : (
+    <>
+    {/* @ts-ignore */}
     <Link className={className} {...props} />
+    </>
   )
 }
