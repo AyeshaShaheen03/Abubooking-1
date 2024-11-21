@@ -1,0 +1,46 @@
+{
+     "navbar": {
+      "home": "Home",
+      "features": "Features",
+      "reviews": "Reviews",
+      "pricing": "Pricing",
+      "faqs": "FAQs",
+      "contactUs": "Contact Us"
+  },
+
+  
+    "footer": {
+    "title": "Abubooking",
+    "subtitle": "Invest at the perfect time.",
+    "downloadApp": "Download the app",
+    "scanQRCode": "Scan the QR code to download the app from the App Store.",
+    "email_placeholder": "Email address",
+    "join_newsletter": "Join our newsletter",
+    "join_newsletter_short": "Join newsletter",
+    "all_rights_reserved": "All rights reserved."
+  },
+  
+    "hero": {
+      "title": "Personal AI Assistant in Your Pocket",
+      "description": "Your personalized, goal-driven assistant powered by a market place of specialized agents- helping you manage daily tasks, bookings and organizations, all while keeping your data private and secure.",
+      "watchVideo": "Watch the video",
+      "featuredIn": "As featured in"
+    },
+    "Features": {
+      "title": "Why Choose Abubooking"
+    },
+
+  "Pricing": {
+      "title": "Flat pricing, no manag. fees",
+       "description": "Weatherr you are one person trying to get ahead or a big firm trying to take over the world, we have got a plan for you"
+    }, 
+  "Review": {
+      "title": "Everyone is changing their life with Pocket",
+      "description": " Thousands of people have doubled their net-worth in the last 30 days."
+    },
+    "FAQs": {
+      "title": " Frequently asked questions",
+      "description": " آلاف الأشخاص قد ضاعفوا ثروتهم الصافية في آخر 30 يومًا"
+    }
+  
+}

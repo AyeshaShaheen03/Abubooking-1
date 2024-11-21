@@ -1,0 +1,38 @@
+@media screen and (max-width: 2400px) {
+
+    [dir="rtl"] .header-logo {
+      margin-left: 0px;
+      margin-right: 15px;
+  }
+
+  [dir="rtl"] .logo-text{
+    margin-left: 0;
+    margin-right: 10px;
+  }
+  [dir="rtl"] .footer-logo{
+    margin-left: 0;
+    margin-right: 50px;
+  }
+  [dir="rtl"] .featuredin{
+    text-align: right;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 2400px) {
+  
+    [dir="rtl"] .navbar-ul li:nth-child(2) {
+      margin-right: 11px; 
+    }
+
+    [dir="rtl"] .navbar{
+      margin-right: 24px; 
+      margin-left: 0px;
+    }
+  }
+
+  
+
+
+  
+
+ 
